@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastre-se — ARTCOM</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <!-- ====== CABEÇALHO ====== -->
+  <header>
+    <div class="top-bar">
+      <img src="logo.artcom.png" alt="ARTCOM LTDA" class="logo">
+      <nav class="menu-top">
+        <a href="#">Cadastre-se</a>
+        <a href="#">Instagram</a>
+        <a href="#">Sair</a>
+      </nav>
+    </div>
+
+  <!-- Botão admin discreto -->
+  <button id="adminToggle" title="Painel administrativo" class="admin-icon">⚙️</button>
+
+  <!-- Painel admin -->
+  <div id="adminPanel" class="admin-panel hidden">
+    <input id="adminPass" type="password" placeholder="Senha de admin" class="admin-input" />
+    <button id="adminUnlock" class="btn small-btn">Entrar</button>
+    <button id="deleteAll" class="danger" disabled>Apagar todos</button>
+    <div id="adminStatus" class="muted">Não conectado como admin.</div>
+  </div>
+
+  <div class="faixa-mensagem">
+    O cadastro tem como objetivo contabilizar o alcance do site, fazendo isso você estará nos ajudando com seu feedback - AGRADEÇO!! 😊
+  </div>
+</header>
+
+  <main class="container">
+    <section class="cadastro-box">
+      <div class="cadastro-content">
+        <img src="https://cdn-icons-png.flaticon.com/512/1256/1256650.png" alt="Avatar" class="avatar">
+        <div>
+          <h1>Cadastre-se</h1>
+          <p>Nosso cadastro é simples, rápido e não pede dados privados.  
+          Ajude-nos a conhecer nosso público e melhore sua experiência no site!</p>
+          <button id="openFormBtn" class="btn">Fazer meu cadastro</button>
+        </div>
+      </div>
+
+      <div id="formArea" class="form-area">
+        <div class="form-row">
+          <label for="nome">Nome</label>
+          <input id="nome" type="text" placeholder="Seu nome completo" />
+        </div>
+        <div class="form-row">
+          <label for="idade">Idade</label>
+          <input id="idade" type="number" min="0" class="small" placeholder="Idade" />
+          <label for="raca">Raça</label>
+          <select id="raca" class="small">
+            <option value="negro">Negro</option>
+            <option value="pardo">Pardo</option>
+            <option value="branco">Branco</option>
+            <option value="indigena">Indígena</option>
+            <option value="outros">Outros</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="profissao">Profissão</label>
+          <input id="profissao" type="text" placeholder="Profissão que quer/exerce" />
+        </div>
+
+        <!-- NOVO CAMPO DE AVALIAÇÃO -->
+        <div class="form-row">
+          <label for="avaliacao">Avaliação</label>
+          <select id="avaliacao" class="small">
+            <option value="Excelente">Excelente</option>
+            <option value="Bom">Bom</option>
+            <option value="Regular">Regular</option>
+            <option value="Ruim">Ruim</option>
+            <option value="Péssimo">Péssimo</option>
+          </select>
+        </div>
+
+        <div class="submit-row">
+          <button id="sendBtn" class="btn">Enviar</button>
+          <button id="cancelBtn" class="btn cancel">Fechar</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="cadastros-lista" id="cadastros">
+      <h2>Cadastros Realizados</h2>
+      <div id="lista"></div>
+    </section>
+  </main>
+
+ <!-- ====== RODAPÉ ====== -->
+  <footer>
+    © 2025 EDUCA+ – LTDA | Projeto Cultural Brasileiro
+  </footer>
+
+  <!-- Script separado -->
+  <script type="module" src="script.js"></script>
+</body>
+</html>
